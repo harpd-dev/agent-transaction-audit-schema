@@ -1,0 +1,27 @@
+{
+  "name": "@harpd/agent-transaction-audit-schema",
+  "version": "0.1.0",
+  "description": "Canonical, protocol-agnostic audit record for agent payments. Normalizes x402/MPP/AP2 into one schema and validates it. Zero runtime deps.",
+  "type": "module",
+  "main": "src/index.js",
+  "module": "src/index.js",
+  "types": "src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js",
+      "require": "./src/index.js"
+    }
+  },
+  "files": ["src"],
+  "keywords": ["agent-commerce", "audit", "compliance", "x402", "mpp", "ap2", "payment-schema", "harpd"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/harpd-dev/agent-transaction-audit-schema.git"
+  },
+  "homepage": "https://harpd.com/docs/audit-schema",
+  "bugs": {
+    "url": "https://github.com/harpd-dev/agent-transaction-audit-schema/issues"
+  }
+}
